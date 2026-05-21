@@ -1,0 +1,6 @@
+{
+  "name": "CosmoGraph",
+  "description": "An interactive astronomy visualization app combining mathematics, coordinate graphs, and space exploration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
